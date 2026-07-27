@@ -1,0 +1,6 @@
+{
+  "name": "Studio Web",
+  "description": "Sitio web profesional y portafolio de desarrollos de Studio Web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
